@@ -1,0 +1,14 @@
+{
+  "milestone": "day-02",
+  "team": "lvshaokang",
+  "members": [
+    "吕绍康"
+  ],
+  "repository_url": "https://github.com/kang666868/ai-camp-2026-d2-lvshaokang",
+  "run_command": ".\\.venv\\Scripts\\python.exe train.py --model cnn --epochs 2 --max-per-class 600 --seed 2026",
+  "test_command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v",
+  "report": "report.md",
+  "presentation": "presentation.pptx",
+  "presentation_minutes": 3,
+  "student_confirmed_no_secrets": false
+}
